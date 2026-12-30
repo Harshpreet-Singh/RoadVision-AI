@@ -1,6 +1,39 @@
-# RoadVision AI
+ <p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/YOLOv8-Object%20Detection-00FFFF?style=for-the-badge" alt="YOLOv8" />
+  <img src="https://img.shields.io/badge/PyTorch-Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/Streamlit-Frontend-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/ReportLab-PDF%20Reports-8B4513?style=for-the-badge" alt="ReportLab" />
+</p>
 
-Intelligent Road Damage Detection and Maintenance Prioritization Using Computer Vision
+<p align="center">
+  <img src="https://img.shields.io/badge/Dataset-RDD2022-orange?style=for-the-badge" alt="RDD2022" />
+  <img src="https://img.shields.io/badge/mAP%4050-57.4%25-brightgreen?style=for-the-badge" alt="mAP50" />
+  <img src="https://img.shields.io/badge/Precision-62.3%25-success?style=for-the-badge" alt="Precision" />
+  <img src="https://img.shields.io/badge/Inference-~9.6ms%2Fimage-blue?style=for-the-badge" alt="Inference Speed" />
+</p>
+
+<h1 align="center">RoadVision AI</h1>
+
+<p align="center">
+  <strong>Intelligent Road Damage Detection & Maintenance Prioritization</strong>
+</p>
+
+<p align="center">
+  An end-to-end Computer Vision system that detects potholes and road cracks using YOLOv8, analyzes damage severity, and supports infrastructure maintenance through real-time detection, interactive dashboards, and automated inspection reports.
+</p>
+
+## ROADVISION AI PREVIEW
+
+<p align="center">
+  <img src="assets/roadvision-showcase.png"
+       alt="RoadVision AI - Intelligent Road Damage Detection System"
+       width="100%" />
+</p>
+
+---
 
 ## Overview
 
